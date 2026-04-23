@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "测试",
+    "description": "网络无法连接",
+    "submitter": "测试",
+    "category": "技术问题",
+    "priority": "high",
+    "status": "resolved",
+    "created_at": "2026-04-23T05:37:19.702Z",
+    "updated_at": "2026-04-23T05:38:22.380Z"
+  },
+  {
+    "id": 2,
+    "title": "测试",
+    "description": "测试",
+    "submitter": "测试",
+    "category": "功能需求",
+    "priority": "high",
+    "status": "pending",
+    "created_at": "2026-04-23T13:44:31.781Z",
+    "updated_at": "2026-04-23T13:44:31.781Z"
+  },
+  {
+    "id": 3,
+    "title": "测试",
+    "description": "测试",
+    "submitter": "测试",
+    "category": "技术问题",
+    "priority": "medium",
+    "status": "closed",
+    "created_at": "2026-04-23T13:45:25.927Z",
+    "updated_at": "2026-04-23T13:45:54.551Z"
+  },
+  {
+    "id": 4,
+    "title": "测试",
+    "description": "你",
+    "submitter": "测试",
+    "category": "咨询服务",
+    "priority": "low",
+    "status": "pending",
+    "created_at": "2026-04-23T14:46:58.203Z",
+    "updated_at": "2026-04-23T14:46:58.203Z"
+  }
+]
