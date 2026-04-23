@@ -551,8 +551,8 @@ function renderStatusChart(statusStats) {
                 <span class="chart-bar-label">${label}</span>
                 <div class="chart-bar-fill">
                     <div class="chart-bar-inner" style="width: ${percentage}%; background: ${getStatusColor(key)};"></div>
-                    <span class="chart-bar-count">${count}</span>
                 </div>
+                <span class="chart-bar-count">${count}</span>
             </div>
         `;
     }).join('');
@@ -574,8 +574,8 @@ function renderCategoryChart(categoryStats) {
                 <span class="chart-bar-label">${escapeHtml(cat.category || '未分类')}</span>
                 <div class="chart-bar-fill">
                     <div class="chart-bar-inner" style="width: ${percentage}%;"></div>
-                    <span class="chart-bar-count">${cat.count}</span>
                 </div>
+                <span class="chart-bar-count">${cat.count}</span>
             </div>
         `;
     }).join('');
@@ -594,8 +594,8 @@ function renderPriorityChart(priorityStats) {
                 <span class="chart-bar-label">${label}</span>
                 <div class="chart-bar-fill">
                     <div class="chart-bar-inner" style="width: ${percentage}%; background: ${getPriorityColor(key)};"></div>
-                    <span class="chart-bar-count">${count}</span>
                 </div>
+                <span class="chart-bar-count">${count}</span>
             </div>
         `;
     }).join('');

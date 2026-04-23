@@ -485,9 +485,11 @@ textarea {
 }
 
 .chart-bar-label {
-    width: 100px;
-    font-size: 0.85rem;
+    width: 80px;
+    font-size: 0.9rem;
     color: var(--text-muted);
+    flex-shrink: 0;
+    margin-right: 1rem;
 }
 
 .chart-bar-fill {
@@ -496,7 +498,7 @@ textarea {
     background: var(--border-color);
     border-radius: 12px;
     overflow: hidden;
-    position: relative;
+    min-width: 50px;
 }
 
 .chart-bar-inner {
@@ -507,13 +509,13 @@ textarea {
 }
 
 .chart-bar-count {
-    position: absolute;
-    right: 8px;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 0.75rem;
-    color: var(--text-muted);
-    font-weight: 500;
+    width: 50px;
+    text-align: left;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-left: 1rem;
+    flex-shrink: 0;
 }
 
 .trend-chart {
