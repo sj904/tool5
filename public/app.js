@@ -121,8 +121,8 @@ async function refreshTickets() {
         if (tickets.length === 0) {
             ticketList.innerHTML = `
                 <div class="empty-state">
-                    <h3>暂无工单</h3>
-                    <p>切换到"提交工单"标签提交您的第一个工单</p>
+                    <h3>暂无数据</h3>
+                    <p>没有找到符合条件的工单</p>
                 </div>
             `;
             return;
@@ -159,6 +159,13 @@ async function refreshTickets() {
             </div>
         `;
     }
+}
+
+function resetFilters() {
+    document.getElementById('filter-status').value = '';
+    document.getElementById('filter-priority').value = '';
+    document.getElementById('search-tickets').value = '';
+    refreshTickets();
 }
 
 async function viewTicketDetail(id) {
@@ -281,8 +288,8 @@ async function submitTicket(e) {
     const priority = document.getElementById('ticket-priority').value;
     const description = document.getElementById('ticket-description').value.trim();
 
-    if (!title || !submitter) {
-        showToast('请填写必填字段', 'error');
+    if (!title || !submitter || !category) {
+        showToast('请填写所有必填字段', 'error');
         return;
     }
 

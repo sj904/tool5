@@ -60,8 +60,8 @@ app.post('/api/tickets', (req, res) => {
   try {
     const { title, description, submitter, category, priority } = req.body;
     
-    if (!title || !submitter) {
-      return res.status(400).json({ success: false, message: '标题和提交人不能为空' });
+    if (!title || !submitter || !category) {
+      return res.status(400).json({ success: false, message: '标题、提交人和类别不能为空' });
     }
 
     const newTicket = db.createTicket({

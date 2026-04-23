@@ -45,6 +45,7 @@
                         <input type="text" id="search-tickets" placeholder="搜索工单...">
                     </div>
                     <button class="btn btn-primary" onclick="refreshTickets()">刷新</button>
+                    <button class="btn btn-secondary" onclick="resetFilters()">重置</button>
                 </div>
 
                 <div class="ticket-list" id="ticket-list">
@@ -66,8 +67,8 @@
                         </div>
                         <div class="form-row">
                             <div class="form-group">
-                                <label for="ticket-category">类别</label>
-                                <select id="ticket-category">
+                                <label for="ticket-category">类别 *</label>
+                                <select id="ticket-category" required>
                                     <option value="">请选择类别</option>
                                 </select>
                             </div>

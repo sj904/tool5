@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": 1,
+    "ticket_id": "1",
+    "category": "技术问题",
+    "problem": "测试",
+    "cause_analysis": "光线被挖断了",
+    "solution": "已恢复",
+    "tags": "技术问题",
+    "usage_count": 0,
+    "created_at": "2026-04-23T05:38:22.371Z",
+    "updated_at": "2026-04-23T05:38:22.371Z"
+  },
+  {
+    "id": 2,
+    "ticket_id": "3",
+    "category": "技术问题",
+    "problem": "测试",
+    "cause_analysis": "v",
+    "solution": "vhv",
+    "tags": "技术问题",
+    "usage_count": 2,
+    "created_at": "2026-04-23T13:45:54.529Z",
+    "updated_at": "2026-04-23T13:52:33.964Z"
+  }
+]

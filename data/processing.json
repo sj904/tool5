@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "ticket_id": "1",
+    "handler": "测试",
+    "process_content": "光线被挖断了",
+    "cause_analysis": "光线被挖断了",
+    "solution": "已恢复",
+    "created_at": "2026-04-23T05:38:22.367Z"
+  },
+  {
+    "id": 2,
+    "ticket_id": "3",
+    "handler": "测试",
+    "process_content": "下",
+    "cause_analysis": "v",
+    "solution": "vhv",
+    "created_at": "2026-04-23T13:45:54.522Z"
+  }
+]
