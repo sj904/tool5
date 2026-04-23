@@ -1,0 +1,19 @@
+{
+  "name": "ticket-system",
+  "version": "1.0.0",
+  "description": "工单系统 - 包含工单提交、工单处理、统计分析、知识库功能",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["ticket", "工单系统", "knowledge-base", "知识库"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "uuid": "^9.0.0"
+  }
+}
